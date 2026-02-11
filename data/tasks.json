@@ -6,17 +6,18 @@
       "description": "Found 10 unread voicemails in info@hurricaneshutterswholesale.com. Transcribe each one and email summaries to Matt.",
       "status": "review",
       "priority": "high",
+      "tags": [],
       "subtasks": [
-        { "id": "sub_001", "title": "VM1: Eldon Taylor - Order #17132 status", "done": true },
-        { "id": "sub_002", "title": "VM2: Customer - Timeline/delivery follow-up", "done": true },
-        { "id": "sub_003", "title": "VM3: Patrick Trous - SALES (card declining)", "done": true },
-        { "id": "sub_004", "title": "VM4: Sherry Burger - Follow-up call", "done": true },
-        { "id": "sub_005", "title": "VM5: Hang-up (3s)", "done": true },
-        { "id": "sub_006", "title": "VM6: Juliana Rojas - URGENT ESCALATION", "done": true },
-        { "id": "sub_007", "title": "VM7: Andy - Simple callback", "done": true },
-        { "id": "sub_008", "title": "VM8: Eric - Callback request", "done": true },
-        { "id": "sub_009", "title": "VM9: Paul Elias - Sliding door inquiry", "done": true },
-        { "id": "sub_010", "title": "VM10: Hang-up (2s)", "done": true }
+        {"id": "sub_001", "title": "VM1: Eldon Taylor - Order #17132 status", "done": true},
+        {"id": "sub_002", "title": "VM2: Customer - Timeline/delivery follow-up", "done": true},
+        {"id": "sub_003", "title": "VM3: Patrick Trous - SALES (card declining)", "done": true},
+        {"id": "sub_004", "title": "VM4: Sherry Burger - Follow-up call", "done": true},
+        {"id": "sub_005", "title": "VM5: Hang-up (3s)", "done": true},
+        {"id": "sub_006", "title": "VM6: Juliana Rojas - URGENT ESCALATION", "done": true},
+        {"id": "sub_007", "title": "VM7: Andy - Simple callback", "done": true},
+        {"id": "sub_008", "title": "VM8: Eric - Callback request", "done": true},
+        {"id": "sub_009", "title": "VM9: Paul Elias - Sliding door inquiry", "done": true},
+        {"id": "sub_010", "title": "VM10: Hang-up (2s)", "done": true}
       ],
       "comments": [
         {
@@ -35,11 +36,12 @@
       "description": "Update all check cron jobs to REQUIRE Telegram notification. If notification fails, job fails. This ensures Matt always gets results.",
       "status": "done",
       "priority": "high",
+      "tags": [],
       "subtasks": [
-        { "id": "sub_001", "title": "Update 8:45am check cron", "done": true },
-        { "id": "sub_002", "title": "Update 11:45am check cron", "done": true },
-        { "id": "sub_003", "title": "Update 4:30pm check cron", "done": true },
-        { "id": "sub_004", "title": "Test at next scheduled time (11:45am)", "done": false }
+        {"id": "sub_001", "title": "Update 8:45am check cron", "done": true},
+        {"id": "sub_002", "title": "Update 11:45am check cron", "done": true},
+        {"id": "sub_003", "title": "Update 4:30pm check cron", "done": true},
+        {"id": "sub_004", "title": "Test at next scheduled time (11:45am)", "done": false}
       ],
       "dod": "Next check sends Telegram notification with results, whether found or not.",
       "comments": [
